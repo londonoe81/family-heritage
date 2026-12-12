@@ -327,7 +327,8 @@
   .btn-filter.active[data-filter="maternal"] { background: var(--maternal); border-color: var(--maternal); }
   .btn-filter.active[data-filter="paternal"] { background: var(--paternal); border-color: var(--paternal); }
   .btn-filter.active[data-filter="shared"],
-  .btn-filter.active[data-filter="sephardic"] { background: var(--shared); border-color: var(--shared); }
+  .btn-filter.active[data-filter="sephardic"],
+  .btn-filter.active[data-filter="grandparent"] { background: var(--shared); border-color: var(--shared); }
 
   .sort-select {
     font-family: var(--sans);
@@ -1442,7 +1443,7 @@
       <div class="gaps-box">
         <h4>Archival Transparency &mdash; Open 19th-Century Parish Gaps</h4>
         <p>
-          To keep this chronicle strictly accurate, we never invent missing links. A handful of 19th-century Colombian parish records are not yet digitized online and remain open for future archival research: the parents of <strong>Julio Londoño González</strong> (paternal great-grandfather), the exact parish link connecting <strong>Emiliano Jaramillo &amp; Concepción Pastora Gaviria</strong> to the colonial Gaviria/Jaramillo trees, the parents of <strong>María Natalia García Esponda</strong> (Ibagué, 1867&ndash;1891) and <strong>María Julia Mejía Peláez</strong> (Sonsón), and the intermediate Antioquia links immediately above <strong>José Salvador Restrepo Arango</strong> (b. c. 1823).
+          To keep this chronicle strictly accurate, we never invent missing links. A handful of 19th-century Colombian parish records remain open for future archival research: the parents of <strong>Julio Londoño González</strong> (paternal great-grandfather), the parents of <strong>Emiliano Jaramillo &amp; Pastora Gaviria</strong> in Medellín, the parents of <strong>María Julia Mejía Peláez</strong> (Sonsón), and the intermediate Antioquia links immediately above <strong>José Salvador Restrepo Arango</strong> (1824&ndash;1894).
         </p>
       </div>
     </div>
@@ -1455,13 +1456,14 @@
         <span class="chapter-eyebrow">Part III &middot; Lives &amp; Legacies</span>
         <h2>Consequential &amp; Memorable Ancestors</h2>
         <p>
-          From a revolutionary orator executed in 1816 and the Colombian jurist who chaired the opening of the United Nations, to a Genoese naval gunner, a Seville sailor, and the grandfather who named Villa Restrepo and sparked Termales del Rancho. Click any profile to read the full biographical essay.
+          Beginning with dedicated profiles of all four of our grandparents—followed by the statesmen, poets&rsquo; kin, colonial founders, sailors, and pioneers across nearly five centuries. Click any profile to read the full biographical essay.
         </p>
       </div>
 
       <div class="controls-bar">
         <div class="filter-group" id="bioFilters">
-          <button class="btn-filter active" data-filter="all">All 12 Profiles</button>
+          <button class="btn-filter active" data-filter="all">All 14 Profiles</button>
+          <button class="btn-filter" data-filter="grandparent">Our 4 Grandparents</button>
           <button class="btn-filter" data-filter="maternal">Mother&rsquo;s Side</button>
           <button class="btn-filter" data-filter="paternal">Father&rsquo;s Side</button>
           <button class="btn-filter" data-filter="shared">Shared Pillars</button>
@@ -2060,7 +2062,7 @@ const TREE_DATA = {
         title: "Camilo Londoño Jaramillo",
         tag: "paternal",
         tagText: "Londoño · Jaramillo · Botero · Bernal",
-        desc: "Discoverer and founder of Termales del Rancho in Tolima&rsquo;s Cañón del Combeima; brother of celebrated Ibagué urbanizer Diego Londoño Jaramillo (1917–2005).",
+        desc: "Discoverer and founder of Termales del Rancho in Tolima&rsquo;s Cañón del Combeima; father of Helena (1940–2000), Jaime (1942–2020), Guillermo (†2010), and Hernando; brother of Ibagué urbanizer Diego Londoño Jaramillo (1917–2005).",
         nodes: [
           {
             title: "Parents: Julio Londoño González & Sixta Tulia Jaramillo Mejía",
@@ -2093,22 +2095,31 @@ const TREE_DATA = {
       {
         title: "Natalia Jaramillo Restrepo (1914–1979)",
         tag: "paternal",
-        tagText: "Jaramillo · Restrepo · Escobar · Sephardic Line",
-        desc: "Sister of Julia (1917–1995) and Aunt Sara Jaramillo Restrepo (1919–2004). Carries our documented Llerena Sephardic converso lineage.",
+        tagText: "Jaramillo · Restrepo · García Esponda · Sephardic",
+        desc: "Born in Ibagué (1914) and died in Bogotá (1979). Eldest of three sisters with Julia (1917–1995) and Aunt Sara (1919–2004); mother of Helena, Jaime, Guillermo, and Hernando.",
         nodes: [
           {
-            title: "Parents: Hernando Jaramillo Gaviria & Sara Restrepo García",
+            title: "Parents: Hernando Jaramillo Gaviria (Engineer) & Sara Restrepo García",
             open: true,
             items: [
-              "<strong>Hernando Jaramillo Gaviria</strong> (c. 1883, Medellín – Feb 19, 1939, Bogotá) &mdash; son of Emiliano Jaramillo &amp; Concepción Pastora Gaviria (colonial Gaviria branch).",
-              "<strong>Sara Restrepo García</strong> (1889–1978; m. Jan 28, 1914, Ibagué) &mdash; daughter of <strong>Martín Restrepo Escobar (&ldquo;Papatín&rdquo;)</strong> &amp; <strong>María Natalia García Esponda</strong> (1867–1891, Basque surname <em>Esponda</em> in Ibagué)."
+              "<strong>Hernando Jaramillo Gaviria</strong> (c. 1883, Medellín – Feb 19, 1939, Bogotá) &mdash; Medellín-born <strong>engineer (<em>ingeniero</em>)</strong>, son of Emiliano Jaramillo &amp; Pastora Gaviria.",
+              "<strong>Sara Restrepo García</strong> (May 2, 1889, Ibagué – Feb 26, 1978, Bogotá; m. Jan 28, 1914, Ibagué) &mdash; daughter of <strong>Martín Restrepo Escobar (&ldquo;Papatín&rdquo;)</strong> &amp; <strong>María Natalia García Esponda</strong>.",
+              "<strong>Natalia&rsquo;s sisters</strong>: <strong>Julia</strong> (Dec 25, 1917 – c. 1995, m. Jacinto Echeverry) and <strong>Sara</strong> (June 14, 1919 – 2004, m. Luis Guillermo Torres Muñoz; traveled to Rio de Janeiro in 1942)."
+            ]
+          },
+          {
+            title: "García Lozano & Esponda Varón (Ibagué & Tuluá) — & Poet Cousin",
+            items: [
+              "<strong>María Natalia García Esponda</strong> (May 28, 1867 – Dec 30, 1891, Ibagué) &mdash; Natalia&rsquo;s maternal grandmother and namesake; eldest of 7 children of <strong>José Natalio García Lozano</strong> (1837, Tuluá – 1911, Ibagué) &amp; <strong>Elisa Esponda Varón</strong> (c. 1843–1920, Ibagué).",
+              "<strong>Basque Esponda &amp; Valle del Cauca roots</strong>: Elisa was daughter of <strong>Nicolás Esponda González</strong> (b. c. 1810, Basque surname <em>Ezponda</em>) &amp; <strong>Juliana de la Cruz Varón Robayo</strong>; José Natalio was son of Manuel José García (1818–1888) &amp; María Manuela Lozano Jaramillo (1822–1900).",
+              "<strong>Literary Cousin</strong>: María Natalia&rsquo;s sister <strong>Julia García Esponda</strong> (1880–1905, m. Supreme Court President Germán D. Pardo) was the mother of celebrated Colombian poet <strong>Germán Pardo García (1902–1991)</strong>—making him first cousin to Natalia&rsquo;s mother Sara."
             ]
           },
           {
             title: "From Ibagué's Combeima Canyon Back to Amalfi & Medellín",
             items: [
-              "<strong>Martín Restrepo Escobar (&ldquo;Papatín&rdquo;)</strong> (c. 1860, Amalfi – 1937, Ibagué) &mdash; founder of Hacienda Tolima (27,400 ha) and namesake of Villa Restrepo.",
-              "<strong>José Salvador Restrepo Arango</strong> (b. c. 1823, Medellín) &amp; <strong>Sara Escobar Ruiz</strong> (b. c. 1831).",
+              "<strong>Martín Restrepo Escobar (&ldquo;Papatín&rdquo;)</strong> (c. 1860, Amalfi – Aug 18, 1937, Ibagué) &mdash; founder of Hacienda Tolima and namesake of Villa Restrepo.",
+              "<strong>José Salvador Restrepo Arango</strong> (1824–1894, Medellín) &amp; <strong>Sara Escobar Ruiz</strong> (1832–1919).",
               "<strong>José María Alberto Escobar Trujillo</strong> (1801–1849, co-founder of Amalfi) &amp; <strong>Bibiana Ruiz Ortega</strong> (Santa Rosa de Osos)."
             ]
           },
@@ -2133,6 +2144,80 @@ const TREE_DATA = {
 // =========================================================================
 const BIOS = [
   {
+    id: "hernando-martinez",
+    name: "Hernando Martínez Cárdenas",
+    years: "20th Century, Bogotá",
+    side: "maternal",
+    grandparent: true,
+    sideLabel: "Maternal Grandfather",
+    role: "Partner in Trujillo Gómez & Martínez Cárdenas — Shapers of Modern Bogotá",
+    monogram: "HMC",
+    monogramSub: "Martínez Cárdenas · Bogotá",
+    excerpt: "United Popayán’s colonial heritage with mid-century Colombian modernism alongside his architect and engineer brothers Ignacio and José María.",
+    lineage: "Rafael Martínez Mosquera (Popayán) & Elena Cárdenas Arboleda → Hernando Martínez Cárdenas (m. Carlota Zuleta Torres).",
+    paragraphs: [
+      "Born in Bogotá to Popayán-born Rafael Martínez Mosquera (1870–1961) and Elena Cárdenas Arboleda, our maternal grandfather Hernando Martínez Cárdenas came of age during the decades when Bogotá transformed from a quiet Andean capital into a showcase of modern Latin American architecture.",
+      "Growing up alongside siblings Ignacio (1908–1960, a Universidad Nacional-trained engineer and architect), José María, Jesuit priest Jaime (†1997), Isabel (b. 1900), Clara (b. 1906), and Elena (†1991), Hernando joined his brothers Ignacio and José María in 1949 as a partner in the distinguished firm <em>Trujillo Gómez &amp; Martínez Cárdenas</em>.",
+      "The firm left an enduring architectural imprint across Bogotá—designing and building the French Ambassador’s residence, the monumental Hospital Militar Central (1953), and Residencias El Nogal, and serving as local contractors for Skidmore, Owings &amp; Merrill’s landmark Banco de Bogotá headquarters.",
+      "Through his marriage to Carlota Zuleta Torres, Hernando united Popayán’s storied colonial and independence lineages—Martínez, Mosquera, Arboleda, and a double descent from Camilo Torres Tenorio—with Antioquia’s and Boyacá’s intellectual traditions."
+    ]
+  },
+  {
+    id: "carlota-zuleta",
+    name: "Carlota Zuleta Torres",
+    years: "20th Century, Bogotá",
+    side: "maternal",
+    grandparent: true,
+    sideLabel: "Maternal Grandmother",
+    role: "Carlota Zuleta de Martínez — Bridge of Antioquia, Boyacá & Bogotá",
+    monogram: "CZT",
+    monogramSub: "Zuleta Torres · Bogotá",
+    excerpt: "Born in Bogotá into a family of jurists, diplomats, and historians, she carried both her father Eduardo Zuleta Ángel’s international statesmanship and her mother Lucía Torres’s Boyacá roots.",
+    lineage: "Dr. Eduardo Zuleta Gaviria & Josefa Ángel Echeverri → Dr. Eduardo Zuleta Ángel & Lucía Torres (Belén de Cerinza, Boyacá) → Carlota Zuleta Torres (m. Hernando Martínez Cárdenas).",
+    paragraphs: [
+      "Born in Bogotá as <strong>Carlota Zuleta Torres</strong>—known after marriage as <em>Carlota Zuleta de Martínez</em>—our maternal grandmother grew up at the heart of Colombia’s civic, legal, and cultural life alongside her siblings Bernardo, Margarita, Guillermo, María Teresa, and María Cristina.",
+      "Her father, <strong>Dr. Eduardo Zuleta Ángel (1899–1973)</strong>, was one of Colombia’s foremost jurists and diplomats—Supreme Court Magistrate, four-time Cabinet Minister, Ambassador to the United States, and Chairman of the Preparatory Commission that opened the very first United Nations General Assembly in London in January 1946. Her mother, <strong>Lucía Torres</strong>, brought deep highland roots from <strong>Belén de Cerinza, Boyacá</strong>.",
+      "Through her paternal grandfather, <strong>Dr. Eduardo Zuleta Gaviria (1864–1937)</strong>—physician, diplomat, Rector of Medellín’s Escuela Nacional de Minas, and President of the Colombian Academy of History—Carlota inherited a rich Antioqueño tapestry stretching back to Basque Álava (<em>Gaviria</em>), Gipuzkoa (<em>Echeverri</em>), Asturian Castropol (<em>Restrepo</em>), and 16th-century Santafé (<em>Herrera</em>).",
+      "Her marriage to Hernando Martínez Cárdenas wove together two of Colombia’s most historic regional traditions—Popayán and Antioquia—in the heart of Bogotá."
+    ]
+  },
+  {
+    id: "camilo-londono",
+    name: "Camilo Londoño Jaramillo",
+    years: "20th Century, Tolima",
+    side: "paternal",
+    grandparent: true,
+    sideLabel: "Paternal Grandfather",
+    role: "Discoverer & Founder of Termales del Rancho in the Combeima Canyon",
+    img: "nevado_tolima",
+    excerpt: "Spotted volcanic steam while searching for lost cattle beneath Nevado del Tolima in the 1930s and founded Termales del Rancho; brother of visionary Ibagué urbanizer Diego Londoño Jaramillo.",
+    lineage: "Julio Londoño González & Sixta Tulia Jaramillo Mejía → Camilo Londoño Jaramillo (m. Natalia Jaramillo Restrepo) → Helena, Jaime, Guillermo & Hernando Londoño Jaramillo.",
+    paragraphs: [
+      "Our paternal grandfather <strong>Camilo Londoño Jaramillo</strong>—son of Julio Londoño González and Sixta Tulia Jaramillo Mejía—carried the pioneering Antioqueño heritage of Sonsón and Rionegro (including our Genoese <em>Botero</em> and Requena <em>Londoño</em> roots) into the Andean valleys of Tolima.",
+      "His most famous family story took place during the 1930s in the upper Cañón del Combeima. While riding through the sector of El Silencio on his father-in-law Martín Restrepo Escobar’s Hacienda Tolima looking for stray cattle, Camilo noticed a plume of steam rising from the mountainside on a bright, sunny day.",
+      "Investigating the vapor, he discovered natural geothermal hot springs warmed by Nevado del Tolima. Camilo acquired the parcel from Martín Restrepo Escobar, excavated and built the first bathing pool, and founded <strong>Termales del Rancho</strong>—a beloved mountain landmark that endured for generations.",
+      "With his wife <strong>Natalia Jaramillo Restrepo (1914–1979)</strong>, Camilo raised four children: <strong>Helena (1940–2000)</strong>, our father <strong>Jaime (1942–2020)</strong>, <strong>Guillermo (†2010)</strong>, and <strong>Hernando</strong>. Camilo’s younger brother, our great-uncle <strong>Diego Londoño Jaramillo (1917–2005)</strong>, became one of modern Ibagué’s most influential urbanizers, shaping neighborhoods including La Gaviota, San Diego, Santa Bárbara, Ambalá, Ciruelos, Mandarinos, Chicó, and Modelia."
+    ]
+  },
+  {
+    id: "natalia-jaramillo",
+    name: "Natalia Jaramillo Restrepo",
+    years: "1914–1979",
+    side: "paternal",
+    grandparent: true,
+    sideLabel: "Paternal Grandmother",
+    role: "Ibagué-Born Matriarch — Combeima, Literary & Sephardic Heritage",
+    img: "combeima",
+    excerpt: "Born in Ibagué in 1914 to a Medellín engineer and Martín Restrepo’s daughter, she was named for her grandmother María Natalia García Esponda—aunt of celebrated poet Germán Pardo García.",
+    lineage: "Hernando Jaramillo Gaviria (ingeniero) & Sara Restrepo García (1889–1978) → Natalia Jaramillo Restrepo (1914–1979, m. Camilo Londoño Jaramillo) → Jaime Londoño Jaramillo.",
+    paragraphs: [
+      "Born in <strong>Ibagué, Tolima in 1914</strong>—the very year her parents married there on January 28, 1914—our paternal grandmother <strong>Natalia Jaramillo Restrepo</strong> was the eldest of three daughters of Medellín-born engineer (<em>ingeniero</em>) <strong>Hernando Jaramillo Gaviria (c. 1883–1939)</strong> and <strong>Sara Restrepo García (1889–1978)</strong>. Her younger sisters were <strong>Julia (1917–1995)</strong> and <strong>Sara (1919–2004, our father’s Aunt Sara)</strong>, both of whom later traveled to Rio de Janeiro, Brazil (with Sara relocating there in 1942 after marrying Luis Guillermo Torres Muñoz).",
+      "Even her given name tells a poignant family story. Natalia was named for her maternal grandmother, <strong>María Natalia García Esponda (1867–1891)</strong>—who died in Ibagué at just 24 the year she gave birth to Sara’s brother Salvador—and María Natalia herself was named for her father, <strong>José Natalio García Lozano (1837–1911)</strong> of Tuluá and Ibagué, who married <strong>Elisa Esponda Varón (c. 1843–1920)</strong> of Ibagué’s Basque-rooted Esponda family.",
+      "Remarkably, Bogotá’s 1905 municipal obituary book confirms that María Natalia’s younger sister <strong>Julia García Esponda (1880–1905)</strong> married Supreme Court President Germán D. Pardo and was the mother of <strong>Germán Pardo García (1902–1991)</strong>—one of Colombia’s greatest 20th-century poets and a Nobel Prize in Literature nominee—making him first cousin to Natalia’s mother Sara.",
+      "Natalia lost her father suddenly in Bogotá in February 1939 when she was about 24, just before starting her own family with <strong>Camilo Londoño Jaramillo</strong>. Together they raised four children: <strong>Helena (1940–2000)</strong>, our father <strong>Jaime (1942–2020)</strong>, <strong>Guillermo (†2010)</strong>, and <strong>Hernando</strong>. Through her mother’s side, Natalia also carried both the Cañón del Combeima legacy of her grandfather “Papatín” and our documented 14-generation Sephardic <em>converso</em> lineage from Llerena, Spain. She passed away in <strong>Bogotá in 1979</strong> at age 65, one year after her mother Sara."
+    ]
+  },
+  {
     id: "camilo-torres",
     name: "Camilo Torres Tenorio",
     years: "1766–1816",
@@ -2155,7 +2240,7 @@ const BIOS = [
     name: "Dr. Eduardo Zuleta Ángel",
     years: "1899–1973",
     side: "maternal",
-    sideLabel: "Mother's Side (Great-Grandfather)",
+    sideLabel: "Mother's Side (Gt-Grandfather)",
     role: "Chairman of the First UN General Assembly Preparatory Commission",
     img: "zuleta_angel_un1946",
     portrait: true,
@@ -2186,54 +2271,20 @@ const BIOS = [
     ]
   },
   {
-    id: "hernando-martinez",
-    name: "Hernando Martínez Cárdenas",
-    years: "20th Century, Bogotá",
-    side: "maternal",
-    sideLabel: "Mother's Side (Grandfather)",
-    role: "Partner in Trujillo Gómez & Martínez Cárdenas — Shapers of Modern Bogotá",
-    monogram: "HMC",
-    monogramSub: "Martínez Cárdenas · Bogotá",
-    excerpt: "United Popayán’s colonial heritage with mid-century Colombian modernism alongside his architect and engineer brothers Ignacio and José María.",
-    lineage: "Rafael Martínez Mosquera (Popayán) & Elena Cárdenas Arboleda → Hernando Martínez Cárdenas (m. Carlota Zuleta Torres).",
-    paragraphs: [
-      "Born in Bogotá to Popayán-born Rafael Martínez Mosquera and Elena Cárdenas Arboleda, our maternal grandfather Hernando Martínez Cárdenas came of age during the decades when Bogotá transformed from a quiet highland capital into a modern architectural showcase.",
-      "In 1949, Hernando joined his brothers Ignacio Martínez Cárdenas (1908–1960, a Universidad Nacional-trained engineer and architect) and José María in the prominent firm <em>Trujillo Gómez &amp; Martínez Cárdenas</em>.",
-      "The firm left an unmistakable imprint on Bogotá’s skyline and civic fabric—designing and building the French Ambassador’s residence, the monumental Hospital Militar Central (1953), Residencias El Nogal, and serving as local contractors for Skidmore, Owings &amp; Merrill’s landmark Banco de Bogotá headquarters.",
-      "Through his marriage to Carlota Zuleta Torres, Hernando united Popayán’s classic republican lineages (Martínez, Mosquera, Arboleda, and Camilo Torres) with Antioquia’s and Boyacá’s intellectual traditions."
-    ]
-  },
-  {
     id: "papatin-restrepo",
     name: "Martín Restrepo Escobar (“Papatín”)",
     years: "c. 1860–1937",
     side: "paternal",
     sideLabel: "Father's Side (2x Gt-Grandfather)",
     role: "“Dueño del Cañón del Combeima” & Namesake of Villa Restrepo",
-    img: "combeima",
-    excerpt: "Born in Amalfi, Antioquia, he moved south to Tolima, built 27,400-hectare Hacienda Tolima in the Combeima Canyon, and gave his surname to the town of Villa Restrepo.",
+    img: "santafe_antioquia",
+    excerpt: "Born in Amalfi, Antioquia, he moved south to Tolima, built Hacienda Tolima in the Combeima Canyon, and gave his surname to the town of Villa Restrepo.",
     lineage: "Marcos López de Restrepo (Asturias) & Francisco Escobar (Seville) → José Salvador Restrepo & Sara Escobar → Martín Restrepo Escobar → Sara Restrepo → Natalia Jaramillo.",
     paragraphs: [
       "Born around 1860 in Amalfi, Antioquia—the very town his maternal grandfather Alberto Escobar Trujillo had helped found—Martín Restrepo Escobar carried the restless frontier spirit of the <em>colonización antioqueña</em> southward into the towering valleys of Tolima.",
-      "In Ibagué, on July 30, 1888, he married María Natalia García Esponda (1867–1891). Four years later, in 1892, he established <strong>Hacienda Tolima</strong> in the dramatic Cañón del Combeima beneath Nevado del Tolima. Starting with 3,000 hectares, he steadily expanded the estate to an astonishing <strong>27,400 hectares</strong> stretching from Llanitos all the way to the high Páramo de Romerales—earning the nickname <em>“El Dueño del Cañón del Combeima.”</em>",
+      "In Ibagué, on July 30, 1888, he married María Natalia García Esponda (1867–1891). Four years later, in 1892, he established <strong>Hacienda Tolima</strong> in the dramatic Cañón del Combeima beneath Nevado del Tolima. Starting with 3,000 hectares purchased for 1,000 pesos, he steadily expanded the estate to over <strong>25,000–27,400 hectares</strong> stretching from Llanitos to the high Páramo de Romerales—earning the nickname <em>“El Dueño del Cañón del Combeima.”</em>",
       "Around his sugar mill (<em>trapiche</em>) in the canyon grew a thriving settlement that still bears his name today: <strong>Villa Restrepo</strong>. Family memory also recalls his distinctive adobe home, the <em>Casa de Balcón</em> in Pastales.",
       "Known affectionately to generations as “Papatín,” he died in Ibagué on August 18, 1937 and was buried in the Catedral Metropolitana de Ibagué."
-    ]
-  },
-  {
-    id: "camilo-diego-londono",
-    name: "Camilo & Diego Londoño Jaramillo",
-    years: "20th Century, Tolima",
-    side: "paternal",
-    sideLabel: "Father's Side (Grandfather & Uncle)",
-    role: "Founder of Termales del Rancho & Visionary Urbanizer of Ibagué",
-    img: "nevado_tolima",
-    excerpt: "While grandfather Camilo spotted volcanic steam while hunting lost cattle and founded Termales del Rancho, his brother Diego designed and built much of modern Ibagué.",
-    lineage: "Julio Londoño González & Sixta Tulia Jaramillo Mejía → Camilo Londoño Jaramillo (m. Natalia Jaramillo Restrepo) & brother Diego Londoño Jaramillo (1917–2005).",
-    paragraphs: [
-      "Our paternal grandfather <strong>Camilo Londoño Jaramillo</strong> left one of the most vivid stories in Tolima’s Combeima Canyon. During the 1930s, while riding through the misty upper sector of El Silencio on his father-in-law Martín Restrepo Escobar’s Hacienda Tolima in search of stray cattle, he noticed a plume of steam rising from the mountainside on a bright, sunny day.",
-      "Investigating the vapor, he discovered natural geothermal hot springs heated by Nevado del Tolima. Camilo acquired the parcel from Martín Restrepo Escobar, excavated and built the first bathing pool, and founded <strong>Termales del Rancho</strong>—a beloved mountain landmark in the canyon.",
-      "Equally remarkable was Camilo’s younger brother, our great-uncle <strong>Diego Londoño Jaramillo (1917–2005)</strong>. Born in Manizales, Diego became one of the most influential urbanizers in the history of Ibagué, developing whole neighborhoods that define the city today—including La Gaviota, San Diego, Santa Bárbara, Ambalá, Ciruelos, Mandarinos, Chicó, and Modelia."
     ]
   },
   {
@@ -2550,7 +2601,7 @@ function selectTreeTab(side) {
 let activeBioFilter = "all";
 
 function renderBios() {
-  const list = BIOS.filter(b => activeBioFilter === "all" || b.side === activeBioFilter);
+  const list = BIOS.filter(b => activeBioFilter === "all" || (activeBioFilter === "grandparent" ? !!b.grandparent : b.side === activeBioFilter));
   document.getElementById("bioGrid").innerHTML = list.map(b => {
     const imgObj = b.img ? IMAGES[b.img] : null;
     const mediaHtml = imgObj
